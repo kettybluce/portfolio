@@ -1,5 +1,8 @@
 # Portfolio — 单页作品集
 
+- 🌐 在线预览：https://kettybluce.github.io/portfolio/
+- 💻 源码仓库：https://github.com/kettybluce/portfolio
+
 一个零依赖的单页个人作品集网站，双击 `index.html` 即可在浏览器打开，也能直接托管到 GitHub Pages。
 
 ## 改成你自己的信息
